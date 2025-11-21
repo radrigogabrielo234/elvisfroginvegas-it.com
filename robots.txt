@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elvisfroginvegas-it.com/sitemap.xml
